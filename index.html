@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Snake Game</h1>
+      <div class="hud" aria-live="polite">
+        <p>Score: <span id="score">0</span></p>
+        <p>High Score: <span id="high-score">0</span></p>
+      </div>
+
+      <canvas
+        id="board"
+        width="480"
+        height="480"
+        aria-label="Snake game board"
+      ></canvas>
+
+      <p class="hint">Use arrow keys or WASD to move. Press Space to restart after game over.</p>
+      <p id="status" class="status">Press any arrow key to start.</p>
+    </main>
+
+    <script src="snake.js"></script>
+  </body>
+</html>
